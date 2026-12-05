@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- пламя (visual-v1, вариант 1) в координатах 64×64: рамка x 18..46, y 4..48, центр (32, 26);
+         ×1.2 и сдвиг в центр 108 → занимает ~34×53 внутри безопасной зоны 66dp -->
+    <group
+        android:scaleX="1.2"
+        android:scaleY="1.2"
+        android:translateX="15.6"
+        android:translateY="22.8">
+        <path android:pathData="M32,4 C35,13 46,18 46,34 A14,14 0 0,1 18,34 C18,26 22,22 25,18 C25,24 28,27 31,27 C29,19 32,11 32,4 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="32"
+                    android:startY="48"
+                    android:endX="32"
+                    android:endY="4">
+                    <item android:offset="0" android:color="#FF1E6FD9" />
+                    <item android:offset="1" android:color="#FF4FC3F7" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path android:pathData="M32,30 C34,35 39,37 39,44 A7,7 0 0,1 25,44 C25,40 27,38 29,36 C29,39 30,40 32,40 C31,36 32,33 32,30 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="32"
+                    android:startY="51"
+                    android:endX="32"
+                    android:endY="30">
+                    <item android:offset="0" android:color="#FFBFEFFF" />
+                    <item android:offset="1" android:color="#FFFFFFFF" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+</vector>

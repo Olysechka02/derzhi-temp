@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hand-drawn calves (gastrocnemius heads + soleus) with faint lower-leg/heel context. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp" android:height="200dp"
+    android:viewportWidth="400" android:viewportHeight="400">
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.17" android:pathData="M84,0 L166,0 C176,30 184,70 180,105 C176,150 156,200 148,262 C146,285 146,300 148,312 C156,330 160,355 156,380 C140,392 110,392 94,380 C90,355 94,330 102,312 C104,300 104,285 102,262 C94,200 74,150 70,105 C66,70 74,30 84,0 Z"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.17" android:pathData="M 316,0 L 234,0 C 224,30 216,70 220,105 C 224,150 244,200 252,262 C 254,285 254,300 252,312 C 244,330 240,355 244,380 C 260,392 290,392 306,380 C 310,355 306,330 298,312 C 296,300 296,285 298,262 C 306,200 326,150 330,105 C 334,70 326,30 316,0 Z"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.3" android:pathData="M92,5 C110,18 140,18 158,5 C140,26 110,26 92,5 Z"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.3" android:pathData="M 308,5 C 290,18 260,18 242,5 C 260,26 290,26 308,5 Z"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.55" android:pathData="M88,110 C80,130 98,175 108,205 C114,230 118,250 119,262 L131,262 C132,250 136,230 142,205 C152,175 170,130 162,110 Z"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.55" android:pathData="M 312,110 C 320,130 302,175 292,205 C 286,230 282,250 281,262 L 269,262 C 268,250 264,230 258,205 C 248,175 230,130 238,110 Z"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.4" android:pathData="M118,215 C120,250 120,290 117,322 L133,322 C130,290 130,250 132,215 C128,224 122,224 118,215 Z"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.4" android:pathData="M 282,215 C 280,250 280,290 283,322 L 267,322 C 270,290 270,250 268,215 C 272,224 278,224 282,215 Z"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="1" android:pathData="M 122.4,34.5 C 110.4,28.9 91.5,34.5 84.6,55.9 C 77.7,83.8 81.1,116.3 94.9,144.2 C 105.2,164.7 115.5,179.5 122.4,188.8 C 124.1,153.5 124.1,88.4 122.4,34.5 Z"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="1" android:pathData="M 277.6,34.5 C 289.6,28.9 308.5,34.5 315.4,55.9 C 322.3,83.8 318.9,116.3 305.1,144.2 C 294.8,164.7 284.5,179.5 277.6,188.8 C 275.9,153.5 275.9,88.4 277.6,34.5 Z"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="1" android:pathData="M 127.6,34.5 C 139.6,28.9 158.5,34.5 165.4,55.9 C 172.3,83.8 168.9,121.0 155.1,153.5 C 144.8,179.5 134.5,200.0 127.6,213.0 C 125.9,162.8 125.9,88.4 127.6,34.5 Z"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="1" android:pathData="M 272.4,34.5 C 260.4,28.9 241.5,34.5 234.6,55.9 C 227.7,83.8 231.1,121.0 244.9,153.5 C 255.2,179.5 265.5,200.0 272.4,213.0 C 274.1,162.8 274.1,88.4 272.4,34.5 Z"/>
+</vector>

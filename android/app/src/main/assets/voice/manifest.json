@@ -1,0 +1,806 @@
+{
+ "voice": "kseniya",
+ "sampleRate": 48000,
+ "clips": [
+  {
+   "id": "num_0",
+   "text": "ноль",
+   "file": "num_0.ogg"
+  },
+  {
+   "id": "num_1",
+   "text": "один",
+   "file": "num_1.ogg"
+  },
+  {
+   "id": "num_2",
+   "text": "два",
+   "file": "num_2.ogg"
+  },
+  {
+   "id": "num_3",
+   "text": "три",
+   "file": "num_3.ogg"
+  },
+  {
+   "id": "num_4",
+   "text": "четыре",
+   "file": "num_4.ogg"
+  },
+  {
+   "id": "num_5",
+   "text": "пять",
+   "file": "num_5.ogg"
+  },
+  {
+   "id": "num_6",
+   "text": "шесть",
+   "file": "num_6.ogg"
+  },
+  {
+   "id": "num_7",
+   "text": "семь",
+   "file": "num_7.ogg"
+  },
+  {
+   "id": "num_8",
+   "text": "восемь",
+   "file": "num_8.ogg"
+  },
+  {
+   "id": "num_9",
+   "text": "девять",
+   "file": "num_9.ogg"
+  },
+  {
+   "id": "num_10",
+   "text": "десять",
+   "file": "num_10.ogg"
+  },
+  {
+   "id": "num_11",
+   "text": "одиннадцать",
+   "file": "num_11.ogg"
+  },
+  {
+   "id": "num_12",
+   "text": "двенадцать",
+   "file": "num_12.ogg"
+  },
+  {
+   "id": "num_13",
+   "text": "тринадцать",
+   "file": "num_13.ogg"
+  },
+  {
+   "id": "num_14",
+   "text": "четырнадцать",
+   "file": "num_14.ogg"
+  },
+  {
+   "id": "num_15",
+   "text": "пятнадцать",
+   "file": "num_15.ogg"
+  },
+  {
+   "id": "num_16",
+   "text": "шестнадцать",
+   "file": "num_16.ogg"
+  },
+  {
+   "id": "num_17",
+   "text": "семнадцать",
+   "file": "num_17.ogg"
+  },
+  {
+   "id": "num_18",
+   "text": "восемнадцать",
+   "file": "num_18.ogg"
+  },
+  {
+   "id": "num_19",
+   "text": "девятнадцать",
+   "file": "num_19.ogg"
+  },
+  {
+   "id": "num_20",
+   "text": "двадцать",
+   "file": "num_20.ogg"
+  },
+  {
+   "id": "num_30",
+   "text": "тридцать",
+   "file": "num_30.ogg"
+  },
+  {
+   "id": "num_40",
+   "text": "сорок",
+   "file": "num_40.ogg"
+  },
+  {
+   "id": "num_50",
+   "text": "пятьдесят",
+   "file": "num_50.ogg"
+  },
+  {
+   "id": "num_60",
+   "text": "шестьдесят",
+   "file": "num_60.ogg"
+  },
+  {
+   "id": "num_70",
+   "text": "семьдесят",
+   "file": "num_70.ogg"
+  },
+  {
+   "id": "num_80",
+   "text": "восемьдесят",
+   "file": "num_80.ogg"
+  },
+  {
+   "id": "num_90",
+   "text": "девяносто",
+   "file": "num_90.ogg"
+  },
+  {
+   "id": "num_100",
+   "text": "сто",
+   "file": "num_100.ogg"
+  },
+  {
+   "id": "num_200",
+   "text": "двести",
+   "file": "num_200.ogg"
+  },
+  {
+   "id": "num_300",
+   "text": "триста",
+   "file": "num_300.ogg"
+  },
+  {
+   "id": "num_400",
+   "text": "четыреста",
+   "file": "num_400.ogg"
+  },
+  {
+   "id": "num_500",
+   "text": "пятьсот",
+   "file": "num_500.ogg"
+  },
+  {
+   "id": "num_600",
+   "text": "шестьсот",
+   "file": "num_600.ogg"
+  },
+  {
+   "id": "num_700",
+   "text": "семьсот",
+   "file": "num_700.ogg"
+  },
+  {
+   "id": "num_800",
+   "text": "восемьсот",
+   "file": "num_800.ogg"
+  },
+  {
+   "id": "num_900",
+   "text": "девятьсот",
+   "file": "num_900.ogg"
+  },
+  {
+   "id": "num_1_f",
+   "text": "одна",
+   "file": "num_1_f.ogg"
+  },
+  {
+   "id": "num_2_f",
+   "text": "две",
+   "file": "num_2_f.ogg"
+  },
+  {
+   "id": "num_1_fa",
+   "text": "одну",
+   "file": "num_1_fa.ogg"
+  },
+  {
+   "id": "w_km_0",
+   "text": "километр",
+   "file": "w_km_0.ogg"
+  },
+  {
+   "id": "w_km_1",
+   "text": "километра",
+   "file": "w_km_1.ogg"
+  },
+  {
+   "id": "w_km_2",
+   "text": "километров",
+   "file": "w_km_2.ogg"
+  },
+  {
+   "id": "w_m_0",
+   "text": "метр",
+   "file": "w_m_0.ogg"
+  },
+  {
+   "id": "w_m_1",
+   "text": "метра",
+   "file": "w_m_1.ogg"
+  },
+  {
+   "id": "w_m_2",
+   "text": "метров",
+   "file": "w_m_2.ogg"
+  },
+  {
+   "id": "w_min_0",
+   "text": "минута",
+   "file": "w_min_0.ogg"
+  },
+  {
+   "id": "w_min_1",
+   "text": "минуты",
+   "file": "w_min_1.ogg"
+  },
+  {
+   "id": "w_min_2",
+   "text": "минут",
+   "file": "w_min_2.ogg"
+  },
+  {
+   "id": "w_sec_0",
+   "text": "секунда",
+   "file": "w_sec_0.ogg"
+  },
+  {
+   "id": "w_sec_1",
+   "text": "секунды",
+   "file": "w_sec_1.ogg"
+  },
+  {
+   "id": "w_sec_2",
+   "text": "секунд",
+   "file": "w_sec_2.ogg"
+  },
+  {
+   "id": "w_times_0",
+   "text": "раз",
+   "file": "w_times_0.ogg"
+  },
+  {
+   "id": "w_times_1",
+   "text": "раза",
+   "file": "w_times_1.ogg"
+  },
+  {
+   "id": "w_times_2",
+   "text": "раз",
+   "file": "w_times_2.ogg"
+  },
+  {
+   "id": "w_min_0a",
+   "text": "минуту",
+   "file": "w_min_0a.ogg"
+  },
+  {
+   "id": "w_sec_0a",
+   "text": "секунду",
+   "file": "w_sec_0a.ogg"
+  },
+  {
+   "id": "fast_note",
+   "text": "Ускорение — не спринт, примерно восемьдесят процентов усилия.",
+   "file": "fast_note.ogg"
+  },
+  {
+   "id": "fast_go",
+   "text": "Ускоряйся!",
+   "file": "fast_go.ogg"
+  },
+  {
+   "id": "easy_recover",
+   "text": "Спокойный бег, восстанавливай дыхание!",
+   "file": "easy_recover.ogg"
+  },
+  {
+   "id": "easy_go",
+   "text": "Спокойный бег.",
+   "file": "easy_go.ogg"
+  },
+  {
+   "id": "walk_go",
+   "text": "Переходи на шаг, отдышись!",
+   "file": "walk_go.ogg"
+  },
+  {
+   "id": "warmup",
+   "text": "Погнали, разминка",
+   "file": "warmup.ogg"
+  },
+  {
+   "id": "cooldown",
+   "text": "Отлично, заминка",
+   "file": "cooldown.ogg"
+  },
+  {
+   "id": "calm",
+   "text": "спокойно",
+   "file": "calm.ogg"
+  },
+  {
+   "id": "left_100m",
+   "text": "Осталось сто метров, дожимай!",
+   "file": "left_100m.ogg"
+  },
+  {
+   "id": "left_10s",
+   "text": "Осталось десять секунд, ещё немного!",
+   "file": "left_10s.ogg"
+  },
+  {
+   "id": "left_100m_easy",
+   "text": "Ещё сто метров спокойно, скоро ускорение.",
+   "file": "left_100m_easy.ogg"
+  },
+  {
+   "id": "left_10s_easy",
+   "text": "Через десять секунд ускорение, готовься!",
+   "file": "left_10s_easy.ogg"
+  },
+  {
+   "id": "left_100m_calm",
+   "text": "Ещё сто метров спокойно, дальше заминка.",
+   "file": "left_100m_calm.ogg"
+  },
+  {
+   "id": "left_10s_calm",
+   "text": "Через десять секунд заминка.",
+   "file": "left_10s_calm.ogg"
+  },
+  {
+   "id": "circuit_rest",
+   "text": "Отдых минута.",
+   "file": "circuit_rest.ogg"
+  },
+  {
+   "id": "circuit_rest_10s",
+   "text": "Через десять секунд следующий круг.",
+   "file": "circuit_rest_10s.ogg"
+  },
+  {
+   "id": "left",
+   "text": "Осталось",
+   "file": "left.ogg"
+  },
+  {
+   "id": "left_f",
+   "text": "Осталась",
+   "file": "left_f.ogg"
+  },
+  {
+   "id": "fast_done",
+   "text": "Пробежала, молодец!",
+   "file": "fast_done.ogg"
+  },
+  {
+   "id": "avg_pace",
+   "text": "Средний темп",
+   "file": "avg_pace.ogg"
+  },
+  {
+   "id": "easy_reminder",
+   "text": "Держи темп, на котором можно говорить. Пульс ниже ста пятидесяти.",
+   "file": "easy_reminder.ogg"
+  },
+  {
+   "id": "resume_run",
+   "text": "Продолжаем тренировку, погнали!",
+   "file": "resume_run.ogg"
+  },
+  {
+   "id": "searching_gps",
+   "text": "Ищу спутники, секунду!",
+   "file": "searching_gps.ogg"
+  },
+  {
+   "id": "gps_off",
+   "text": "Геолокация выключена. Включи её, чтобы я считала километры!",
+   "file": "gps_off.ogg"
+  },
+  {
+   "id": "gps_lost",
+   "text": "Сигнал спутников потерян, километры пока не считаю.",
+   "file": "gps_lost.ogg"
+  },
+  {
+   "id": "gps_back",
+   "text": "Сигнал вернулся, считаю дальше!",
+   "file": "gps_back.ogg"
+  },
+  {
+   "id": "pause_on",
+   "text": "Пауза! Время остановлено.",
+   "file": "pause_on.ogg"
+  },
+  {
+   "id": "pause_off",
+   "text": "Продолжаем!",
+   "file": "pause_off.ogg"
+  },
+  {
+   "id": "per_side",
+   "text": "на каждую сторону.",
+   "file": "per_side.ogg"
+  },
+  {
+   "id": "finished",
+   "text": "Тренировка завершена! Ты просто супер!",
+   "file": "finished.ogg"
+  },
+  {
+   "id": "plan_done",
+   "text": "План выполнен. Можно бежать дальше или нажать стоп.",
+   "file": "plan_done.ogg"
+  },
+  {
+   "id": "seg_walk",
+   "text": "Ходьба.",
+   "file": "seg_walk.ogg"
+  },
+  {
+   "id": "seg_run",
+   "text": "Бег, спокойно.",
+   "file": "seg_run.ogg"
+  },
+  {
+   "id": "rw_walk",
+   "text": "Идём шагом.",
+   "file": "rw_walk.ogg"
+  },
+  {
+   "id": "rw_run",
+   "text": "Побежали!",
+   "file": "rw_run.ogg"
+  },
+  {
+   "id": "seg_fast80",
+   "text": "Ускорение, восемьдесят процентов!",
+   "file": "seg_fast80.ogg"
+  },
+  {
+   "id": "seg_fast100",
+   "text": "Ускорение, в полную силу!",
+   "file": "seg_fast100.ogg"
+  },
+  {
+   "id": "left_10s_run",
+   "text": "Через десять секунд бег.",
+   "file": "left_10s_run.ogg"
+  },
+  {
+   "id": "plan_base_done",
+   "text": "Основа пройдена! Горжусь тобой!",
+   "file": "plan_base_done.ogg"
+  },
+  {
+   "id": "sum_today",
+   "text": "Сегодня ты пробежала",
+   "file": "sum_today.ogg"
+  },
+  {
+   "id": "sum_fast_pace",
+   "text": "Средний темп ускорений",
+   "file": "sum_fast_pace.ogg"
+  },
+  {
+   "id": "sum_faster",
+   "text": "Это быстрее, чем в прошлый раз, на",
+   "file": "sum_faster.ogg"
+  },
+  {
+   "id": "sum_slower",
+   "text": "Это медленнее, чем в прошлый раз, на",
+   "file": "sum_slower.ogg"
+  },
+  {
+   "id": "sum_further",
+   "text": "Это больше, чем в прошлый раз, на",
+   "file": "sum_further.ogg"
+  },
+  {
+   "id": "sum_shorter",
+   "text": "Это меньше, чем в прошлый раз, на",
+   "file": "sum_shorter.ogg"
+  },
+  {
+   "id": "sum_same",
+   "text": "Так же, как в прошлый раз.",
+   "file": "sum_same.ogg"
+  },
+  {
+   "id": "sum_week",
+   "text": "За неделю",
+   "file": "sum_week.ogg"
+  },
+  {
+   "id": "sum_cap_goal",
+   "text": "Цель теперь — тот же пульс при более быстром темпе.",
+   "file": "sum_cap_goal.ogg"
+  },
+  {
+   "id": "enc_01",
+   "text": "Ты отлично держишься!",
+   "file": "enc_01.ogg"
+  },
+  {
+   "id": "enc_02",
+   "text": "Классный ритм, так держать!",
+   "file": "enc_02.ogg"
+  },
+  {
+   "id": "enc_03",
+   "text": "Дыши ровно, всё идёт как надо!",
+   "file": "enc_03.ogg"
+  },
+  {
+   "id": "enc_04",
+   "text": "Ты уже пробежала хороший кусок, супер!",
+   "file": "enc_04.ogg"
+  },
+  {
+   "id": "enc_05",
+   "text": "Расслабь плечи, руки свободно!",
+   "file": "enc_05.ogg"
+  },
+  {
+   "id": "enc_06",
+   "text": "Спокойно и ровно. Ты молодец!",
+   "file": "enc_06.ogg"
+  },
+  {
+   "id": "enc_07",
+   "text": "Ты бежишь лучше, чем тебе кажется!",
+   "file": "enc_07.ogg"
+  },
+  {
+   "id": "enc_08",
+   "text": "Каждый шаг — в копилку!",
+   "file": "enc_08.ogg"
+  },
+  {
+   "id": "enc_09",
+   "text": "Отличный темп, держи его!",
+   "file": "enc_09.ogg"
+  },
+  {
+   "id": "enc_10",
+   "text": "Смотри вперёд, шаг лёгкий!",
+   "file": "enc_10.ogg"
+  },
+  {
+   "id": "enc_11",
+   "text": "Ты справляешься, так держать!",
+   "file": "enc_11.ogg"
+  },
+  {
+   "id": "enc_12",
+   "text": "Всё по плану, ты огонь!",
+   "file": "enc_12.ogg"
+  },
+  {
+   "id": "enc_13",
+   "text": "Держи осанку, бежится легко!",
+   "file": "enc_13.ogg"
+  },
+  {
+   "id": "enc_14",
+   "text": "Хорошо идёшь, не торопись!",
+   "file": "enc_14.ogg"
+  },
+  {
+   "id": "enc_15",
+   "text": "Ты сегодня в отличной форме!",
+   "file": "enc_15.ogg"
+  },
+  {
+   "id": "enc_16",
+   "text": "Мягкое приземление, лёгкий шаг!",
+   "file": "enc_16.ogg"
+  },
+  {
+   "id": "enc_17",
+   "text": "Ты красиво бежишь!",
+   "file": "enc_17.ogg"
+  },
+  {
+   "id": "enc_18",
+   "text": "Расслабь лицо и челюсть, улыбнись!",
+   "file": "enc_18.ogg"
+  },
+  {
+   "id": "enc_19",
+   "text": "Ты делаешь это для себя, и у тебя классно получается!",
+   "file": "enc_19.ogg"
+  },
+  {
+   "id": "enc_20",
+   "text": "Шаг за шагом, у тебя всё получается!",
+   "file": "enc_20.ogg"
+  },
+  {
+   "id": "enc_21",
+   "text": "Подыши глубже, станет легче!",
+   "file": "enc_21.ogg"
+  },
+  {
+   "id": "enc_22",
+   "text": "Отличная работа, продолжай в том же духе!",
+   "file": "enc_22.ogg"
+  },
+  {
+   "id": "enc_23",
+   "text": "Не спеши, сегодня главное — ровный бег!",
+   "file": "enc_23.ogg"
+  },
+  {
+   "id": "enc_24",
+   "text": "Ты вышла на пробежку — это уже супер!",
+   "file": "enc_24.ogg"
+  },
+  {
+   "id": "enc_25",
+   "text": "Отличный день для пробежки!",
+   "file": "enc_25.ogg"
+  },
+  {
+   "id": "ex_knee_pushup",
+   "text": "Отжимания с колен средним хватом.",
+   "file": "ex_knee_pushup.ogg"
+  },
+  {
+   "id": "ex_squat",
+   "text": "Приседания.",
+   "file": "ex_squat.ogg"
+  },
+  {
+   "id": "ex_bench_dip",
+   "text": "Обратные отжимания от лавки.",
+   "file": "ex_bench_dip.ogg"
+  },
+  {
+   "id": "ex_jump_squat",
+   "text": "Выпрыгивания.",
+   "file": "ex_jump_squat.ogg"
+  },
+  {
+   "id": "ex_plank",
+   "text": "Планка.",
+   "file": "ex_plank.ogg"
+  },
+  {
+   "id": "ex_bench_close_pushup",
+   "text": "Отжимания от скамейки узким хватом.",
+   "file": "ex_bench_close_pushup.ogg"
+  },
+  {
+   "id": "ex_mountain_climber",
+   "text": "Скалолаз.",
+   "file": "ex_mountain_climber.ogg"
+  },
+  {
+   "id": "ex_jump_lunge",
+   "text": "Выпады вперёд с прыжком.",
+   "file": "ex_jump_lunge.ogg"
+  },
+  {
+   "id": "ex_pushup",
+   "text": "Обычные отжимания.",
+   "file": "ex_pushup.ogg"
+  },
+  {
+   "id": "ex_bench_glute_bridge",
+   "text": "Ягодичный мост от скамейки.",
+   "file": "ex_bench_glute_bridge.ogg"
+  },
+  {
+   "id": "ex_reverse_lunge",
+   "text": "Выпады назад.",
+   "file": "ex_reverse_lunge.ogg"
+  },
+  {
+   "id": "ex_calf_raise",
+   "text": "Подъёмы на носки.",
+   "file": "ex_calf_raise.ogg"
+  },
+  {
+   "id": "ex_single_leg_rdl",
+   "text": "Румынская тяга на одной ноге.",
+   "file": "ex_single_leg_rdl.ogg"
+  },
+  {
+   "id": "ex_side_plank_bench",
+   "text": "Боковая планка от скамейки.",
+   "file": "ex_side_plank_bench.ogg"
+  },
+  {
+   "id": "ex_step_up",
+   "text": "Зашагивания на скамейку.",
+   "file": "ex_step_up.ogg"
+  },
+  {
+   "id": "ex_bulgarian_split_squat",
+   "text": "Болгарские сплит приседания.",
+   "file": "ex_bulgarian_split_squat.ogg"
+  },
+  {
+   "id": "ex_side_squat_walk",
+   "text": "Ходьба боком в полуприседе.",
+   "file": "ex_side_squat_walk.ogg"
+  },
+  {
+   "id": "ex_wall_sit",
+   "text": "Полуприсед у стены.",
+   "file": "ex_wall_sit.ogg"
+  },
+  {
+   "id": "ex_stretch_quad",
+   "text": "Растяжка квадрицепса.",
+   "file": "ex_stretch_quad.ogg"
+  },
+  {
+   "id": "ex_stretch_calf",
+   "text": "Растяжка икр.",
+   "file": "ex_stretch_calf.ogg"
+  },
+  {
+   "id": "ex_stretch_hamstring",
+   "text": "Растяжка задней поверхности бедра.",
+   "file": "ex_stretch_hamstring.ogg"
+  },
+  {
+   "id": "gym_rest_10s",
+   "text": "Через десять секунд следующий подход!",
+   "file": "gym_rest_10s.ogg"
+  },
+  {
+   "id": "gym_rest_done",
+   "text": "Отдых закончился, погнали!",
+   "file": "gym_rest_done.ogg"
+  },
+  {
+   "id": "gym_time_done",
+   "text": "Время! Отдыхай.",
+   "file": "gym_time_done.ogg"
+  },
+  {
+   "id": "gym_level",
+   "text": "Уровень",
+   "file": "gym_level.ogg"
+  },
+  {
+   "id": "gym_level_in_10",
+   "text": "Через десять секунд уровень",
+   "file": "gym_level_in_10.ogg"
+  },
+  {
+   "id": "trial_raise",
+   "text": "Прибавь уровень.",
+   "file": "trial_raise.ogg"
+  },
+  {
+   "id": "gym_step_warmup",
+   "text": "Разминка.",
+   "file": "gym_step_warmup.ogg"
+  },
+  {
+   "id": "gym_step_cooldown",
+   "text": "Заминка.",
+   "file": "gym_step_cooldown.ogg"
+  },
+  {
+   "id": "gym_stepper_done",
+   "text": "Степпер готов!",
+   "file": "gym_stepper_done.ogg"
+  }
+ ]
+}

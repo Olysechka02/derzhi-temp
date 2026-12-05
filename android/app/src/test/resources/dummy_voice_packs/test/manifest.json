@@ -1,0 +1,8 @@
+{
+ "id": "test",
+ "name": "Тестовый",
+ "sampleRate": 48000,
+ "clips": [
+  {"id": "gym_rest_done", "file": "gym_rest_done.ogg"}
+ ]
+}

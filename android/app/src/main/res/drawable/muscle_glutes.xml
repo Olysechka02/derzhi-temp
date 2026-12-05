@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hand-drawn glutes (maximus + medius) with faint waist/thigh context. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp" android:height="190dp"
+    android:viewportWidth="400" android:viewportHeight="380">
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.17" android:pathData="M105,0 L295,0 C300,60 335,110 345,170 C352,230 335,300 318,350 L214,350 C212,310 206,290 200,282 C194,290 188,310 186,350 L82,350 C65,300 48,230 55,170 C65,110 100,60 105,0 Z"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.6" android:pathData="M190,114 C160,88 105,94 72,136 C66,146 70,156 80,156 C110,132 160,130 190,140 Z"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.6" android:pathData="M 210,114 C 240,88 295,94 328,136 C 334,146 330,156 320,156 C 290,132 240,130 210,140 Z"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="1" android:pathData="M193,156 C165,142 118,146 88,172 C62,205 72,262 110,284 C150,304 188,286 194,250 C196,215 196,185 193,156 Z"/>
+    <path android:fillColor="#FFFFFF" android:fillAlpha="1" android:pathData="M 207,156 C 235,142 282,146 312,172 C 338,205 328,262 290,284 C 250,304 212,286 206,250 C 204,215 204,185 207,156 Z"/>
+</vector>

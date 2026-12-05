@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Маленькая иконка уведомления: белое пламя бренда (монохром). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <group android:translateY="6">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M32,4 C35,13 46,18 46,34 A14,14 0 0,1 18,34 C18,26 22,22 25,18 C25,24 28,27 31,27 C29,19 32,11 32,4 Z" />
+    </group>
+</vector>

@@ -1,0 +1,30 @@
+# Android / Gradle
+*.iml
+.gradle/
+.kotlin/
+.idea/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+
+# Установочные файлы и ключи подписи
+*.apk
+*.aab
+*.jks
+*.keystore
+keystore.properties
+
+# Озвучка: окружение и кэши
+voicegen/.venv/
+voicegen/.torch/
+voicegen/.pipcache/
+voicegen/.uv/
+voicegen/python312/
+__pycache__/
+*.pyc
+
+# Система
+.DS_Store
+Thumbs.db
